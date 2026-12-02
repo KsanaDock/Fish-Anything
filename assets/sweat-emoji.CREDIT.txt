@@ -1,0 +1,5 @@
+"Grinning Face with Sweat" (3moji) by Jeremy Edelblut (jeremytoys).
+https://github.com/jeremytoys/3moji/blob/977c3ca58160f11763873ada32d8116f3d6cfe88/GLB/grinning_face_with_sweat.glb
+GullSync reshaped the eyes, mouth and drop, added brows and lower teeth, adapted colors and fitted the mesh to the head joint.
+Original and adapted model licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/

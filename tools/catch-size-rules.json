@@ -1,0 +1,383 @@
+{
+  "default": 0.6,
+  "byId": {
+    "apple": 0.16,
+    "blue-fish": 0.32,
+    "bomb-fish": 0.34,
+    "burger": 0.22,
+    "health-potion": 0.18,
+    "kettle": 0.3,
+    "oak-tree": 6,
+    "tire": 0.66,
+    "ufo": 3
+  },
+  "categories": {
+    "air_and_space_transport": {
+      "default": 5.5,
+      "titles": [
+        ["inspection drone", 0.65],
+        ["hang glider|orbital service pod", 3.5],
+        ["observation balloon|rescue helicopter", 7],
+        ["airship", 8],
+        ["glider", 4.5]
+      ]
+    },
+    "battlefield_scenery": {
+      "default": 3,
+      "titles": [
+        ["signal tower", 6],
+        ["supply barricade", 2],
+        ["medic station|command post", 3.2]
+      ]
+    },
+    "bosses": {
+      "default": 2.8,
+      "titles": [
+        ["titan|colossal|treant|giant", 4.5],
+        ["bandit|pirate|knight|alien commander", 2]
+      ]
+    },
+    "camping_and_travel": {
+      "default": 0.6,
+      "titles": [
+        ["compass", 0.09],
+        ["lantern", 0.28],
+        ["camping stove", 0.38],
+        ["backpack|portable cooler", 0.55],
+        ["folding camping chair", 0.9],
+        ["travel trunk", 0.75],
+        ["cooking tripod", 1.25],
+        ["sleeping bag", 1.95],
+        ["tent", 2.4]
+      ]
+    },
+    "characters_and_npcs": {"default": 1.72, "titles": [["dwarf|goblin|halfling", 1.25]]},
+    "civilian_characters": {"default": 1.72},
+    "companions_and_creatures": {
+      "default": 0.6,
+      "titles": [
+        ["bee|butterfly", 0.09],
+        ["hamster|mouse|frog|tiny squirrel", 0.18],
+        ["tiny|baby", 0.3],
+        ["ferret|hedgehog|squirrel|crow|parrot|owl|rabbit", 0.42],
+        ["cat|duck|chicken|turtle|otter|red panda", 0.58],
+        ["dog|fox|wolf|raccoon|penguin", 0.75],
+        ["dolphin|unicorn|griffin|dragon", 1.35]
+      ]
+    },
+    "creatures_and_companions": {
+      "default": 0.58,
+      "titles": [
+        ["crow|duck|tortoise", 0.45],
+        ["dog|fox|otter|octopus", 0.75],
+        ["goat|dragon", 1.05]
+      ]
+    },
+    "cuisine_and_markets": {
+      "default": 1.45,
+      "titles": [
+        ["display counter|prep station|cooling case", 1.65],
+        ["ingredient rack", 1.75],
+        ["serving cart", 1.15]
+      ]
+    },
+    "electronics_and_optics": {
+      "default": 0.35,
+      "titles": [
+        ["handheld radio|digital camera|controller|binoculars|barcode scanner", 0.18],
+        ["network router|projector", 0.28],
+        ["portable computer|tabletop radio", 0.38],
+        ["desktop computer station", 1.35]
+      ]
+    },
+    "enemies": {
+      "default": 1.65,
+      "titles": [
+        ["rat creature|insect creature|cursed doll|bat creature", 0.45],
+        ["frog creature|scorpion creature|mimic|mushroom creature|slime creature", 0.85],
+        ["goblin|fire imp|ice imp|pumpkin imp", 1.2],
+        ["troll|golem|animated tree|lava beast|snow beast", 2.6]
+      ]
+    },
+    "enemies_and_bosses": {
+      "default": 1.65,
+      "titles": [
+        ["treasure chest mimic|bat sentinel|slime creature|armored rat", 0.8],
+        ["goblin", 1.2],
+        ["boss|corrupted tree", 2.8]
+      ]
+    },
+    "fantasy_adventurers": {"default": 1.72, "titles": [["dwarf|halfling", 1.2]]},
+    "farming_and_homestead": {
+      "default": 1.6,
+      "titles": [
+        ["beehive box", 0.55],
+        ["nesting cabinet|feeding station|sorting table", 1.4],
+        ["harvest cart|irrigation unit", 1.9],
+        ["storage shed", 3.3]
+      ]
+    },
+    "festivals_and_ceremonies": {
+      "default": 2.3,
+      "titles": [
+        ["trophy", 0.35],
+        ["ceremonial drum|ceremonial gong", 1.1],
+        ["festival booth|offering stage", 2.6],
+        ["ceremony arch|banner tower", 3.1],
+        ["parade float", 4]
+      ]
+    },
+    "fitness_and_rehabilitation": {
+      "default": 1.65,
+      "titles": [
+        ["balance training board", 0.65],
+        ["stationary exercise bicycle", 1.2],
+        ["dumbbell storage rack", 1.35],
+        ["weight bench", 1.5],
+        ["adjustable cable machine", 2.1]
+      ]
+    },
+    "furniture_and_interiors": {
+      "default": 1.45,
+      "titles": [
+        ["storage chest", 0.75],
+        ["dining chair", 0.9],
+        ["hanging chandelier|washstand", 1],
+        ["writing desk", 1.35],
+        ["two-seat sofa", 1.7],
+        ["bookcase|storage cupboard", 1.85],
+        ["single bed|stair segment", 2]
+      ]
+    },
+    "ground_transport": {
+      "default": 3.2,
+      "titles": [
+        ["electric scooter", 1.12],
+        ["bicycle", 1.8],
+        ["cycle|motorcycle|hover bike", 2.1],
+        ["buggy|tracked rover", 3.2],
+        ["delivery van|street sweeper|rescue vehicle", 4.6],
+        ["truck", 5.8]
+      ]
+    },
+    "household_appliances": {
+      "default": 0.6,
+      "titles": [
+        ["electric kettle", 0.3],
+        ["countertop blender|desk fan", 0.44],
+        ["sewing machine", 0.46],
+        ["microwave oven", 0.52],
+        ["portable air conditioner", 0.72],
+        ["washing machine|kitchen stove", 0.9],
+        ["vacuum cleaner", 1.05],
+        ["refrigerator", 1.7]
+      ]
+    },
+    "industrial_machinery": {
+      "default": 2.35,
+      "titles": [
+        ["bench lathe", 1.1],
+        ["sorting machine|hydraulic press", 2.3],
+        ["conveyor unit|loader machine", 3.4],
+        ["drill rig", 3.8]
+      ]
+    },
+    "interactive_objects": {
+      "default": 1.4,
+      "titles": [
+        ["push button|music box", 0.16],
+        ["security camera|wall lever", 0.38],
+        ["rotating valve|drawer|wall-mounted torch|clock", 0.5],
+        ["jack-in-the-box|torch|bell", 0.42],
+        ["storage chest|treasure chest|floor switch|campfire|floor fan", 0.83],
+        ["ceiling fan|gear mechanism|pulley|turret|street barrier", 1.15],
+        ["satellite dish|solar panel", 1.5],
+        ["door|garden gate|cabinet|vending machine|arcade machine|mine cart", 1.95],
+        ["water pump|telescope|robot arm|cannon|fountain|crystal shrine", 1.6],
+        ["boat|teleporter|magic portal|portcullis|water wheel|ballista", 3],
+        ["drawbridge|rope bridge|moving platform|elevator platform|catapult|windmill|crane", 4.3]
+      ]
+    },
+    "items_tools_and_pickups": {
+      "default": 0.35,
+      "titles": [
+        ["dice|coin|chip|gemstone|quest token|playing cards|old key|treasure key", 0.05],
+        ["compass|pocket watch", 0.09],
+        ["antidote|potion|ink bottle|mug|mushroom|egg|feather|shell", 0.18],
+        ["apple", 0.16],
+        ["carrot|cheese wheel|gift box|battery|crystal|candle|camera|flashlight|spoon|screwdriver|wand", 0.22],
+        ["kitchen knife|map|letter|scroll|book|drum|plate|flute|wrench", 0.32],
+        ["fish|bread|meat leg|cooking pot|frying pan|bucket|saw|radio|fuel can|repair kit", 0.35],
+        ["first aid kit|lantern|hammer|torch|space helmet|satchel|spyglass|package", 0.36],
+        ["backpack|watering can|toolbox|oxygen tank|grappling hook|rope", 0.52],
+        ["lute|pickaxe|wood axe", 0.85],
+        ["broom|shovel|checkpoint flag", 1.2],
+        ["fishing rod", 1.65]
+      ]
+    },
+    "laboratory_and_medical": {
+      "default": 1.45,
+      "titles": [
+        ["microscope|centrifuge", 0.45],
+        ["instrument cart", 1.05],
+        ["examination chair|sample cabinet|test fixture", 1.52],
+        ["infusion stand|analysis station", 1.7],
+        ["containment pod|scanner bed", 2.2]
+      ]
+    },
+    "modern_specialists": {"default": 1.76},
+    "modular_architecture": {
+      "default": 3,
+      "titles": [
+        ["railing|fence", 1.8],
+        ["balcony|pillar|roof edge|wall end", 2.6],
+        ["bridge|cave entrance|cave tunnel|dock|tower base|tower middle|tower top", 4.5]
+      ]
+    },
+    "museum_and_field_research": {
+      "default": 1.35,
+      "titles": [
+        ["field kit", 0.42],
+        ["astronomical telescope", 1.45],
+        ["exhibit case|artifact pedestal", 1.1],
+        ["archive cabinet|survey station", 1.7],
+        ["restoration table", 1.5]
+      ]
+    },
+    "musical_instruments": {
+      "default": 0.7,
+      "titles": [
+        ["music box", 0.18],
+        ["accordion", 0.47],
+        ["violin", 0.6],
+        ["saxophone", 0.72],
+        ["acoustic guitar|keyboard", 1.05],
+        ["bass guitar", 1.15],
+        ["drum kit|piano|concert harp", 1.65]
+      ]
+    },
+    "nature_and_environment": {
+      "default": 0.95,
+      "titles": [
+        ["shell cluster|animal nest|lily pad", 0.3],
+        ["mushroom cluster|reed patch|coral cluster|fern patch|seaweed cluster|crystal|flower patch", 0.65],
+        ["boulder|rock pile|bush|grass patch|cactus", 1.2],
+        ["fallen log|tree root arch|cliff piece|volcanic vent|pond|waterfall rock", 3.2],
+        ["pine tree|palm tree|oak tree|dead tree|floating island", 6]
+      ]
+    },
+    "nature_and_garden": {
+      "default": 0.95,
+      "titles": [
+        ["mushroom cluster|fern clump", 0.6],
+        ["garden planter|desert cactus|boulder cluster", 1.25],
+        ["fallen tree log|rock arch", 3.5],
+        ["oak tree|palm tree|pine tree", 6]
+      ]
+    },
+    "props_and_furniture": {
+      "default": 1,
+      "titles": [
+        ["basket|flower pot|sack|lifebuoy|bird cage", 0.5],
+        ["crate|barrel|anvil|campfire|stool|trash bin|potted plant", 0.72],
+        ["chair|mailbox|gravestone|hay bale|boat anchor|dog house", 0.9],
+        ["wheelbarrow|tool rack|weapon rack|dock post|desk|cooking station", 1.35],
+        ["training dummy|cabinet|cupboard|wardrobe|bookshelf|armor stand|workbench", 1.6],
+        ["bed|coffin|counter|table|bench|tent|wagon|fireplace|fountain|market stall", 2],
+        ["fence section|street lamp|signpost", 2.3]
+      ]
+    },
+    "puzzle_and_gameplay_markers": {
+      "default": 1.1,
+      "titles": [
+        ["target node", 0.45],
+        ["path marker", 0.65],
+        ["logic altar|sequence console", 1.2],
+        ["puzzle column", 1.6]
+      ]
+    },
+    "robots_and_constructs": {
+      "default": 1.4,
+      "titles": [
+        ["toy-like knight", 0.36],
+        ["repair drone", 0.55],
+        ["agricultural robot", 0.95],
+        ["exploration rover", 1.25],
+        ["stone courier construct", 1.8]
+      ]
+    },
+    "sports_and_playgrounds": {
+      "default": 2.45,
+      "titles": [
+        ["equipment rack", 1.3],
+        ["score board", 1.65],
+        ["goal frame", 2.3],
+        ["climbing wall|obstacle lane|basketball hoop", 3.2]
+      ]
+    },
+    "traps_and_hazards": {
+      "default": 2.35,
+      "titles": [
+        ["hazard vent|floor trap|wall launcher", 1.2],
+        ["rotating barrier", 2.15],
+        ["pressure tunnel|bridge segment", 3.4]
+      ]
+    },
+    "underwater_structures": {
+      "default": 3.15,
+      "titles": [
+        ["sonar beacon", 1.3],
+        ["sampling station", 2.2],
+        ["docking ring|pressure gate", 3.1],
+        ["observation dome", 4.2]
+      ]
+    },
+    "urban_services": {
+      "default": 1.6,
+      "titles": [
+        ["utility box", 1],
+        ["parking meter", 1.35],
+        ["phone booth|service kiosk", 2.15],
+        ["bus stop", 3.1]
+      ]
+    },
+    "watercraft": {
+      "default": 3.2,
+      "titles": [
+        ["skiff|dinghy|pedal boat", 3],
+        ["canoe|lifeboat", 3.6],
+        ["mini submarine", 4],
+        ["speedboat", 4.8],
+        ["harbor tugboat|research platform", 6.2],
+        ["ferry", 8]
+      ]
+    },
+    "weapons_and_armor": {
+      "default": 0.82,
+      "titles": [
+        ["arrow|crossbow bolt|dagger|throwing knife|wand|magic orb|bomb|gloves|spell book|slingshot|space pistol", 0.33],
+        ["helmet|wizard hat|leather cap|buckler shield|arm guards|boots|leg guards|boomerang", 0.43],
+        ["cape|crossbow|long sword|energy sword|laser rifle|round shield|pirate cutlass|plate armor|battle axe", 0.95],
+        ["long bow|trident|spear|scythe|fishing harpoon|great sword|halberd|magic staff|whip", 1.6]
+      ]
+    },
+    "weapons_armor_and_equipment": {
+      "default": 0.9,
+      "titles": [
+        ["helmet|utility belt", 0.4],
+        ["round shield|breastplate|crossbow", 0.68],
+        ["longsword|battle axe|war hammer", 1.05],
+        ["mage staff|longbow", 1.65]
+      ]
+    },
+    "workshop_and_repair": {
+      "default": 0.85,
+      "titles": [
+        ["cordless drill|angle grinder|bench vise|soldering station", 0.32],
+        ["portable generator|floor jack", 0.62],
+        ["rolling tool chest|drill press", 1.15],
+        ["step ladder|workbench", 1.58]
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "FishAnything",
+  "version_number": "0.12.17",
+  "website_url": "https://github.com/ksanadock/Fish-Anything",
+  "description": "Type anything into existence in How to Fish: real-time AI 3D props, giant catches up to 50m, destructible walkable buildings, reskinned weapons/rods/bombs, flying sky giants, and multiplayer custom heads (EN / 中文).",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2300"
+  ]
+}

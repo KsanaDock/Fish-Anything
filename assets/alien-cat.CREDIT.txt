@@ -1,0 +1,3 @@
+"Alien Cat Meme" by jinwoobox — https://skfb.ly/pEEUu
+Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/
+GullSync adaptation: mesh simplified, texture converted to vertex colors, orientation and head fit adjusted.

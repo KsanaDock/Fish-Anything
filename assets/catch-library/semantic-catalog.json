@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "apple",
+    "name": "苹果",
+    "description": "红色多面苹果，带细果梗和一片绿叶。",
+    "searchText": "苹果。红色多面苹果，带细果梗和一片绿叶。 关键词：红苹果，大苹果，巨大苹果，apple，red apple。 Red faceted apple with a stalk and a single green leaf, fresh fruit."
+  },
+  {
+    "id": "burger",
+    "name": "汉堡",
+    "description": "芝麻面包夹生菜、番茄和肉饼的汉堡。",
+    "searchText": "汉堡。芝麻面包夹生菜、番茄和肉饼的汉堡。 关键词：汉堡包，巨型汉堡，巨无霸汉堡，汉堡堡，burger，hamburger，cheeseburger。 Sesame bun cheeseburger with lettuce, tomato and a patty, sandwich fast food."
+  },
+  {
+    "id": "kettle",
+    "name": "水壶",
+    "description": "橘红色圆壶身，深青色提手和倾斜壶嘴。",
+    "searchText": "水壶。橘红色圆壶身，深青色提手和倾斜壶嘴。 关键词：茶壶，烧水壶，水煲，水瓶，kettle，teapot，tea kettle。 Orange red stove-top teapot, dark teal handle and inclined spout."
+  },
+  {
+    "id": "tire",
+    "name": "轮胎",
+    "description": "有黑色胎纹和金属轮毂的汽车轮胎。",
+    "searchText": "轮胎。有黑色胎纹和金属轮毂的汽车轮胎。 关键词：车胎，车轮，汽车轮胎，tire，tyre，wheel。 Black car tire with visible tread and a silver metal wheel rim."
+  },
+  {
+    "id": "ufo",
+    "name": "飞碟",
+    "description": "蓝灰色圆盘飞碟，顶部是青绿色圆顶舱。",
+    "searchText": "飞碟。蓝灰色圆盘飞碟，顶部是青绿色圆顶舱。 关键词：不明飞行物，外星飞船，外星飞碟，ufo，flying saucer。 UFO flying saucer with a blue-gray disk and turquoise bubble canopy."
+  },
+  {
+    "id": "blue-fish",
+    "name": "蓝鱼",
+    "description": "身体深蓝、长着侧鳍和大眼睛的小鱼。",
+    "searchText": "蓝鱼。身体深蓝、长着侧鳍和大眼睛的小鱼。 关键词：蓝色鱼，蓝色的鱼，小蓝鱼，小鱼，blue fish，fish。 Little blue cartoon fish with a side fin and large eyes."
+  },
+  {
+    "id": "bomb-fish",
+    "name": "炸弹鱼",
+    "description": "黑色圆球形的炸弹鱼，长着黄色鱼尾和弯引信。",
+    "searchText": "炸弹鱼。黑色圆球形的炸弹鱼，长着黄色鱼尾和弯引信。 关键词：炸鱼炸弹，爆炸鱼，带引信的鱼，bomb fish，explosive fish。 Round black bomb-shaped fish with a yellow tail and curved fuse."
+  },
+  {
+    "id": "health-potion",
+    "name": "生命药水",
+    "description": "塞着木塞的小玻璃瓶，装着浅蓝色生命药水。",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000006",
+      "title": "Health potion",
+      "domain": "items_tools_and_pickups"
+    },
+    "searchText": "生命药水。塞着木塞的小玻璃瓶，装着浅蓝色生命药水。 关键词：血瓶，治疗药水，回血药水，红药水，health potion，healing potion。 装补血药的小瓶子，治疗药水、回血药、生命恢复药。 Small corked glass bottle of blue health potion for healing and restoring HP. Health potion. Create a health potion."
+  },
+  {
+    "id": "oak-tree",
+    "name": "橡树",
+    "description": "枝干粗壮、绿色树冠蓬松的橡树。",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000008",
+      "title": "Oak tree",
+      "domain": "nature_and_environment"
+    },
+    "searchText": "橡树。枝干粗壮、绿色树冠蓬松的橡树。 关键词：大橡树，大树，栎树，oak tree，oak。 Oak tree with a thick brown trunk and broad, leafy crown. Oak tree. Create an oak tree."
+  },
+  {
+    "id": "ccore-000068",
+    "name": "棕榈树",
+    "description": "海岛风格的棕榈树，长叶集中在高树干顶端。",
+    "searchText": "棕榈树。海岛风格的棕榈树，长叶集中在高树干顶端。 Palm tree. Create a palm tree.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000068",
+      "title": "Palm tree",
+      "domain": "nature_and_environment",
+      "sha256": "cab56868261c2a5a228cd81657bfaa930bf29f4d94c232f0b879a7c79a2c9d38",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000084",
+    "name": "金币",
+    "description": "一枚金色钱币。",
+    "searchText": "金币。一枚金色钱币。 Gold coin. Create a gold coin.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000084",
+      "title": "Gold coin",
+      "domain": "items_tools_and_pickups",
+      "sha256": "892ad37d70079e3a052eda6d2e8f631e84a137e6cdb0836c1c4ee51bb92e98f2",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000108",
+    "name": "宝箱",
+    "description": "带盖的宝藏箱。",
+    "searchText": "宝箱。带盖的宝藏箱。 Treasure chest that can open and close. Create a treasure chest that can open and close.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000108",
+      "title": "Treasure chest that can open and close",
+      "domain": "interactive_objects",
+      "sha256": "8e50793ce9a73e821085823525fa6c80bf3349614767b398787c98871cbcdb6d",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000118",
+    "name": "木制宝箱",
+    "description": "带盖的木质藏宝箱。",
+    "searchText": "木制宝箱。带盖的木质藏宝箱。 Wooden treasure chest that can open and close. Create a wooden treasure chest that can open and close.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000118",
+      "title": "Wooden treasure chest that can open and close",
+      "domain": "interactive_objects",
+      "sha256": "0c5dfe4143f5ca034329c5d5459197cc356686fcc6ede22b34f11386ba87ca4c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000184",
+    "name": "水晶",
+    "description": "一块多面晶石。",
+    "searchText": "水晶。一块多面晶石。 Crystal. Create a crystal.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000184",
+      "title": "Crystal",
+      "domain": "items_tools_and_pickups",
+      "sha256": "3e11c8fcac9a313a3f83cb7d1f54504306c9742ddf2f3e112eba3c69c706f6a6",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000202",
+    "name": "浣熊",
+    "description": "一只带面罩花纹的浣熊。",
+    "searchText": "浣熊。一只带面罩花纹的浣熊。 Raccoon companion. Create a raccoon companion.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000202",
+      "title": "Raccoon companion",
+      "domain": "companions_and_creatures",
+      "sha256": "aeb09fe25944cd09ebd9af77d93d78492c20949612567fd8cb977567b96b4a4c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000264",
+    "name": "手提灯笼",
+    "description": "可手提的灯笼。",
+    "searchText": "手提灯笼。可手提的灯笼。 Lantern. Create a lantern.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000264",
+      "title": "Lantern",
+      "domain": "items_tools_and_pickups",
+      "sha256": "33a8521590b6210931e5c3e208d7afff32d17977a84ad275c54c7b978e973a26",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000304",
+    "name": "蜡烛",
+    "description": "立式蜡烛。",
+    "searchText": "蜡烛。立式蜡烛。 Candle. Create a candle.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000304",
+      "title": "Candle",
+      "domain": "items_tools_and_pickups",
+      "sha256": "cd54c291d208942707ba28eae3fe3f78490a737ec0f678c4f6e5940376691cde",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000362",
+    "name": "松鼠",
+    "description": "一只尾巴蓬松的小松鼠。",
+    "searchText": "松鼠。一只尾巴蓬松的小松鼠。 Squirrel companion. Create a squirrel companion.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000362",
+      "title": "Squirrel companion",
+      "domain": "companions_and_creatures",
+      "sha256": "eb4544ddba3c6257895fbc50054a1862d4f28292c138be8fce0655b6a4c30d99",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000456",
+    "name": "仙人掌",
+    "description": "一棵仙人掌。",
+    "searchText": "仙人掌。一棵仙人掌。 Cactus. Create a cactus.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000456",
+      "title": "Cactus",
+      "domain": "nature_and_environment",
+      "sha256": "375b3a97ae220f3d46e3c1e5c5e863fc4fbdc6c05eba11824fb67f2c70bb398c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000515",
+    "name": "篝火",
+    "description": "木柴堆和火焰组成的篝火。",
+    "searchText": "篝火。木柴堆和火焰组成的篝火。 Campfire. Create a campfire.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000515",
+      "title": "Campfire",
+      "domain": "props_and_furniture",
+      "sha256": "b1dabff67ed756d53dd8e699e8b2f93ff1934eb29800ed503df1d78bb38d5b1c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000522",
+    "name": "乌龟",
+    "description": "一只带龟壳的乌龟。",
+    "searchText": "乌龟。一只带龟壳的乌龟。 Turtle companion. Create a turtle companion.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000522",
+      "title": "Turtle companion",
+      "domain": "companions_and_creatures",
+      "sha256": "bb927e5bc6fad8e5e9b82d61179c80045415211d39ff888cbf5525b9c47751f7",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000564",
+    "name": "鱼竿",
+    "description": "用于钓鱼的鱼竿模型。",
+    "searchText": "鱼竿。用于钓鱼的鱼竿模型。 Fishing rod. Create a fishing rod.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000564",
+      "title": "Fishing rod",
+      "domain": "items_tools_and_pickups",
+      "sha256": "c5d8a2a64afe6e7462215ea6da3cec62f59b9265029c64d21b434c5f8ab9f07c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000602",
+    "name": "鸭子",
+    "description": "一只鸭子。",
+    "searchText": "鸭子。一只鸭子。 Duck companion. Create a duck companion.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000602",
+      "title": "Duck companion",
+      "domain": "companions_and_creatures",
+      "sha256": "36e5f0313c24181b96203ffcd1d887b93af6f1623628aef44f814993efb5e469",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000612",
+    "name": "小鸭子",
+    "description": "一只小鸭子。",
+    "searchText": "小鸭子。一只小鸭子。 Baby duck companion. Create a baby duck companion.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000612",
+      "title": "Baby duck companion",
+      "domain": "companions_and_creatures",
+      "sha256": "7d23593190c70bc6999dae2b28d475d1248b89d2d803ea96e7ef7ffd96e0c39f",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000664",
+    "name": "煮锅",
+    "description": "用于煮东西的锅。",
+    "searchText": "煮锅。用于煮东西的锅。 Cooking pot. Create a cooking pot.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000664",
+      "title": "Cooking pot",
+      "domain": "items_tools_and_pickups",
+      "sha256": "252b685477bf0d5eca887f6082dea3b8be97ab86b8d029d4a23673d13a761013",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000673",
+    "name": "古式圆盾",
+    "description": "一面古式圆形盾牌。",
+    "searchText": "古式圆盾。一面古式圆形盾牌。 Ancient round shield. Create an ancient round shield.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000673",
+      "title": "Ancient round shield",
+      "domain": "weapons_and_armor",
+      "sha256": "305e32146613df1bb44931d4925fa1d92da11708c641fdc069c87d98798af58c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000680",
+    "name": "幽灵",
+    "description": "漂浮的幽灵造型。",
+    "searchText": "幽灵。漂浮的幽灵造型。 Ghost. Create a ghost.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000680",
+      "title": "Ghost",
+      "domain": "enemies",
+      "sha256": "9d16c58cc793cf27c5d17c1026cb75115520a7b323c62dbb948b63667367955e",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000696",
+    "name": "水晶簇",
+    "description": "多块尖晶石组成的晶簇。",
+    "searchText": "水晶簇。多块尖晶石组成的晶簇。 Crystal cluster. Create a crystal cluster.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000696",
+      "title": "Crystal cluster",
+      "domain": "nature_and_environment",
+      "sha256": "93becdb6892940a73040fe5c64255376fb3c1689299f9af9dba7c6b4b257a297",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000784",
+    "name": "面包",
+    "description": "整块面包。",
+    "searchText": "面包。整块面包。 Bread. Create a bread.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000784",
+      "title": "Bread",
+      "domain": "items_tools_and_pickups",
+      "sha256": "64a115f6d78eacf0380371995289a28faef0659a413fd97eddd64250f04ac5a2",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000785",
+    "name": "木箱",
+    "description": "木板拼成的运输箱。",
+    "searchText": "木箱。木板拼成的运输箱。 Wooden crate. Create a wooden crate.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000785",
+      "title": "Wooden crate",
+      "domain": "props_and_furniture",
+      "sha256": "d5da3f1872c11fb6e6c625a3c829d0730988e27b6bd2ce2540135e141cb6fc34",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000794",
+    "name": "魔法面包",
+    "description": "带魔法风格的面包。",
+    "searchText": "魔法面包。带魔法风格的面包。 Magical bread. Create a magical bread.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000794",
+      "title": "Magical bread",
+      "domain": "items_tools_and_pickups",
+      "sha256": "6cf7b0d8ea7db4d2c9020a69838b26c48e6995783cb464fe7f6fc6ac63d32024",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000801",
+    "name": "企鹅",
+    "description": "一只企鹅。",
+    "searchText": "企鹅。一只企鹅。 Penguin companion. Create a penguin companion.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000801",
+      "title": "Penguin companion",
+      "domain": "companions_and_creatures",
+      "sha256": "dc9366dbf4634958c35468f9a4c4163ce4a1bc2fb40bd67e07b71d33c6aa0e29",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000804",
+    "name": "废旧木箱",
+    "description": "旧木箱。",
+    "searchText": "废旧木箱。旧木箱。 Abandoned wooden crate. Create an abandoned wooden crate.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000804",
+      "title": "Abandoned wooden crate",
+      "domain": "props_and_furniture",
+      "sha256": "ed3f92f489861d831a2e0c479f9674f9c0149028f3c8039e8e9ccdd824acfc73",
+      "omittedNonTrianglePrimitives": 9
+    }
+  },
+  {
+    "id": "ccore-000813",
+    "name": "木桶",
+    "description": "圆筒形木桶。",
+    "searchText": "木桶。圆筒形木桶。 Barrel. Create a barrel.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000813",
+      "title": "Barrel",
+      "domain": "props_and_furniture",
+      "sha256": "108b8880156f2f2251e695a8aa02cbbfa0922748e8f44108956a2181da6dd30f",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000821",
+    "name": "圆苹果",
+    "description": "圆形苹果。",
+    "searchText": "圆苹果。圆形苹果。 Apple. Create an apple.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000821",
+      "title": "Apple",
+      "domain": "items_tools_and_pickups",
+      "sha256": "b9d2a5381799cd8e77f3b5716b7a0e0ce231276a26c75740fedb7fbf1763cd13",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000830",
+    "name": "魔法苹果",
+    "description": "幻想风格的苹果。",
+    "searchText": "魔法苹果。幻想风格的苹果。 Magical apple. Create a magical apple.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000830",
+      "title": "Magical apple",
+      "domain": "items_tools_and_pickups",
+      "sha256": "fe0b34971622cf6711650f136fb9fa5974251aff5d7dd43c3de95b2c3f809292",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000836",
+    "name": "老鼠",
+    "description": "一只老鼠。",
+    "searchText": "老鼠。一只老鼠。 Rat creature. Create a rat creature.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000836",
+      "title": "Rat creature",
+      "domain": "enemies",
+      "sha256": "22c76eb39b8fec46739fea47c066d022c4a383a87bd09f0a09f3a18905e0b50c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000848",
+    "name": "魔法胡萝卜",
+    "description": "幻想风格的胡萝卜。",
+    "searchText": "魔法胡萝卜。幻想风格的胡萝卜。 Magical carrot. Create a magical carrot.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000848",
+      "title": "Magical carrot",
+      "domain": "items_tools_and_pickups",
+      "sha256": "e8198b0fff1fbbb61775902b0ad0a5a36dd5bf9401d6c8b67ea4e5873f88b9ab",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000856",
+    "name": "蘑菇",
+    "description": "一朵带菌盖和菌柄的蘑菇。",
+    "searchText": "蘑菇。一朵带菌盖和菌柄的蘑菇。 Mushroom. Create a mushroom.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000856",
+      "title": "Mushroom",
+      "domain": "items_tools_and_pickups",
+      "sha256": "2efe66aff29a4b83661472561902e343bc8032830f1a7108cdb51f70e752deea",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000867",
+    "name": "冰晶",
+    "description": "冰冻风格的尖晶石。",
+    "searchText": "冰晶。冰冻风格的尖晶石。 Ice crystal. Create an ice crystal.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000867",
+      "title": "Ice crystal",
+      "domain": "nature_and_environment",
+      "sha256": "55ccdf9882517c1d932fa2db5edf6079a13d3f9f3607c12782438d84640cded3",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000908",
+    "name": "小龙",
+    "description": "幻想世界的小龙造型。",
+    "searchText": "小龙。幻想世界的小龙造型。 Dragon companion. Create a dragon companion.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000908",
+      "title": "Dragon companion",
+      "domain": "companions_and_creatures",
+      "sha256": "c10a928e933d0a7177b5654db53b2387762cebcda83fab909548491f6e662698",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-000928",
+    "name": "墨水瓶",
+    "description": "用于盛墨水的小瓶子。",
+    "searchText": "墨水瓶。用于盛墨水的小瓶子。 Ink bottle. Create an ink bottle.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-000928",
+      "title": "Ink bottle",
+      "domain": "items_tools_and_pickups",
+      "sha256": "77780ab96753f068c4fafb85cb2825e4d455c2c07a0eee033b945b58769f415b",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001156",
+    "name": "收音机",
+    "description": "收音机造型。",
+    "searchText": "收音机。收音机造型。 Radio. Create a radio.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001156",
+      "title": "Radio",
+      "domain": "items_tools_and_pickups",
+      "sha256": "cf4740925cb2eb23dc136c02f2f9e637737da366d2640f4464d4b608795a1971",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001179",
+    "name": "手电筒",
+    "description": "便携式手电筒。",
+    "searchText": "手电筒。便携式手电筒。 Flashlight. Create a flashlight.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001179",
+      "title": "Flashlight",
+      "domain": "items_tools_and_pickups",
+      "sha256": "28e32274511b4f4e7c439786c67c0523da24d2143e1aef823150b14944fe9be2",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001215",
+    "name": "太空头盔",
+    "description": "宇航员用的头盔。",
+    "searchText": "太空头盔。宇航员用的头盔。 Space helmet. Create a space helmet.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001215",
+      "title": "Space helmet",
+      "domain": "items_tools_and_pickups",
+      "sha256": "f5e3a9cbf93bf1a435e81994024df29ef8df1b1ca5973b8abd65fc84c09ee94d",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001333",
+    "name": "船锚",
+    "description": "停船时使用的锚。",
+    "searchText": "船锚。停船时使用的锚。 Boat anchor. Create a boat anchor.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001333",
+      "title": "Boat anchor",
+      "domain": "props_and_furniture",
+      "sha256": "7370c7dcc4dba67cb612b014276d3a3d6154059719f0326f1eeb7279aa92a885",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001345",
+    "name": "救生圈",
+    "description": "浮在水面上的环形救生圈。",
+    "searchText": "救生圈。浮在水面上的环形救生圈。 Lifebuoy. Create a lifebuoy.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001345",
+      "title": "Lifebuoy",
+      "domain": "props_and_furniture",
+      "sha256": "c8090c3ab8cd49fd621181e2c818b90aca26b04bd12e2f1950554809d23e27fb",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001404",
+    "name": "邮箱",
+    "description": "投递信件用的邮箱。",
+    "searchText": "邮箱。投递信件用的邮箱。 Mailbox. Create a mailbox.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001404",
+      "title": "Mailbox",
+      "domain": "props_and_furniture",
+      "sha256": "7bb23263921b4a7cdc28b57f7201bfc4701d2aa478b1b0fdfaa893c3ca16573c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001494",
+    "name": "小渔船",
+    "description": "开放式小船，用于钓鱼。",
+    "searchText": "小渔船。开放式小船，用于钓鱼。 Fishing skiff. Create a fishing skiff.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001494",
+      "title": "Fishing skiff",
+      "domain": "watercraft",
+      "sha256": "d0432cf9e1228a0db260c3cde9b4cdc82fa6923ed61a56e3b4b74ca568abd066",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-001914",
+    "name": "救援快艇",
+    "description": "水上救援用的快艇。",
+    "searchText": "救援快艇。水上救援用的快艇。 Rescue speedboat. Create a rescue speedboat.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-001914",
+      "title": "Rescue speedboat",
+      "domain": "watercraft",
+      "sha256": "8d9cbb07fb28dbeac8de75bce5bd0b2e8313e76efded587efe37a156c082583f",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002642",
+    "name": "木吉他",
+    "description": "浅木色琴身，圆形音孔，深色指板和琴弦。",
+    "searchText": "木吉他。浅木色琴身，圆形音孔，深色指板和琴弦。 Acoustic guitar. Create an acoustic guitar. Include a hollow body, a connected neck, a supported headstock, a bridge, and strings running coherently between bridge and tuners. Use a pale wooden body with a round sound hole and a dark fingerboard. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002642",
+      "title": "Acoustic guitar",
+      "domain": "musical_instruments",
+      "sha256": "ea95262faa33ccd46671827ced9d2a08fffe811246f5d53828466665fb2ad700",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002673",
+    "name": "绿色营地提灯",
+    "description": "绿金属底座和外壳，透明圆筒灯罩与黑顶盖。",
+    "searchText": "绿色营地提灯。绿金属底座和外壳，透明圆筒灯罩与黑顶盖。 Camp lantern. Create a camp lantern. Include a stable lower base, a supported light enclosure, a protective frame, and a connected carrying handle. Use a green metal body with a clear cylindrical chamber and a black top cap. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002673",
+      "title": "Camp lantern",
+      "domain": "camping_and_travel",
+      "sha256": "9e4f2ed87770c2a7760fa946e283e455c44e5e76b7020c8b729367aba52ca6c5",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002680",
+    "name": "橙色救援快艇",
+    "description": "橙色船体，开放操控台，船尾装着救援梯。",
+    "searchText": "橙色救援快艇。橙色船体，开放操控台，船尾装着救援梯。 Rescue speedboat. Create a rescue speedboat. Include a deep hull, a forward steering console, a rear motor assembly, and side safety rails. Use an orange hull, an open central console, and a rear rescue ladder. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002680",
+      "title": "Rescue speedboat",
+      "domain": "watercraft",
+      "sha256": "d2f04637240ec68e3f29bc9d14f4020639f687f77db25ed7093632335f446725",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002697",
+    "name": "农用机器人",
+    "description": "绿色箱形机身，四个大轮子，前方短采样机械臂。",
+    "searchText": "农用机器人。绿色箱形机身，四个大轮子，前方短采样机械臂。 Agricultural robot character. Create an agricultural robot character. Depict a sturdy main body, attached field tools, visible joint supports, and a clearly grounded locomotion system. Use a green box body on four large wheels with a short front sampling arm. Show the full body with readable limbs, balanced proportions, and all equipment visibly attached or held. Use a plain presentation. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002697",
+      "title": "Agricultural robot character",
+      "domain": "robots_and_constructs",
+      "sha256": "a7f322dd626f6841802f54bf4ca307abc8767e40a12744a0f5da79402a9d6586",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002702",
+    "name": "手持对讲机",
+    "description": "黑色方形机身，顶部有短天线和两个旋钮。",
+    "searchText": "手持对讲机。黑色方形机身，顶部有短天线和两个旋钮。 Handheld radio. Create a handheld radio. Include a solid portable body, a mounted antenna, a speaker grille, and clearly attached controls. Use a black rectangular body with a short antenna and two top control knobs. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002702",
+      "title": "Handheld radio",
+      "domain": "electronics_and_optics",
+      "sha256": "13bc4dd40e3bf63a7288435e5345e10a02a70b0c04c39d5c58e1dfb624dcadf7",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002786",
+    "name": "宝箱怪",
+    "description": "棕色木箱和铁箍，张开的盖子里露出一排短牙齿。",
+    "searchText": "宝箱怪。棕色木箱和铁箍，张开的盖子里露出一排短牙齿。 Treasure chest mimic character. Create a treasure chest mimic character. Depict a hinged treasure-chest body, a clear lid connection, a supported base, and expressive monster features. Use a brown wooden body with iron bands and short teeth lining the open lid. Show the full body with readable limbs, balanced proportions, and all equipment visibly attached or held. Use a plain presentation. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002786",
+      "title": "Treasure chest mimic character",
+      "domain": "enemies_and_bosses",
+      "sha256": "cde34f89fcd3f8d305ff8553c5b184f4ff571aa5c795979e44594185a572776e",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002791",
+    "name": "小提琴",
+    "description": "红棕色提琴，黑指板，两侧有 f 形音孔。",
+    "searchText": "小提琴。红棕色提琴，黑指板，两侧有 f 形音孔。 Violin. Create a violin. Include a hollow waisted body, a connected neck, a supported bridge, a tailpiece, and four strings routed to the pegbox. Use reddish wood with a black fingerboard and two readable f-shaped sound holes. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002791",
+      "title": "Violin",
+      "domain": "musical_instruments",
+      "sha256": "f944caf54ecba72246d41db01cde9ac467f4829689cccf96953f9bdc3aa336af",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002801",
+    "name": "便携水泥搅拌机",
+    "description": "橙色搅拌滚筒，黑色支架和两个运输轮。",
+    "searchText": "便携水泥搅拌机。橙色搅拌滚筒，黑色支架和两个运输轮。 Portable cement mixer. Create a portable cement mixer. Include a supported mixing drum, a tilt frame, a motor housing, and a stable lower chassis. Use an orange drum on a black frame with two transport wheels. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002801",
+      "title": "Portable cement mixer",
+      "domain": "industrial_machinery",
+      "sha256": "ee1b383996d1e6e56c113dec0be9a1ec5563abbbe1f2b04d42cf90472ea19c6c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002805",
+    "name": "红色咖啡机",
+    "description": "红色意式咖啡机，有双冲煮头和宽大的接水盘。",
+    "searchText": "红色咖啡机。红色意式咖啡机，有双冲煮头和宽大的接水盘。 Coffee machine. Create a coffee machine. Include a benchtop housing, an attached water section, dispensing fittings, and a supported drip tray. Use a red espresso body with two brewing heads and a broad ribbed drip tray. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002805",
+      "title": "Coffee machine",
+      "domain": "cuisine_and_markets",
+      "sha256": "90eb9d1d2147048bdc52dc51df3aaea323f8249c39adec1df4390c02c7b9daa4",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002835",
+    "name": "披萨烤炉",
+    "description": "赤陶圆顶，方形石底座和小烟囱。",
+    "searchText": "披萨烤炉。赤陶圆顶，方形石底座和小烟囱。 Pizza oven. Create a pizza oven. Include an insulated cooking chamber, a supported hearth, an entrance opening, and an attached flue. Use a terracotta dome on a square stone pedestal with a small rear chimney. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002835",
+      "title": "Pizza oven",
+      "domain": "cuisine_and_markets",
+      "sha256": "4465b6f517a9bb65e384896319a3e1ac9eb461fb770a46de35b2b82178a1f563",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002836",
+    "name": "天文望远镜",
+    "description": "白色长镜筒，蓝色支架配银色三脚架。",
+    "searchText": "天文望远镜。白色长镜筒，蓝色支架配银色三脚架。 Astronomical telescope. Create an astronomical telescope. Include an optical tube, a supported aiming mount, a tripod, and a clearly attached eyepiece assembly. Use a white long tube on a blue equatorial mount with three silver legs. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002836",
+      "title": "Astronomical telescope",
+      "domain": "museum_and_field_research",
+      "sha256": "10fc03fbe01924326a1e7f5924e1a648f52d8caa2626ff0489f22b182feb2e9f",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002848",
+    "name": "白蓝电水壶",
+    "description": "白色圆壶身，带蓝色把手和短宽壶嘴。",
+    "searchText": "白蓝电水壶。白色圆壶身，带蓝色把手和短宽壶嘴。 Electric kettle. Create an electric kettle. Include a stable vessel body, a connected handle, a fitted lid, a pouring spout, and a supported power base. Use a white rounded body with a blue handle and a short broad spout. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002848",
+      "title": "Electric kettle",
+      "domain": "household_appliances",
+      "sha256": "0374099d9f82ea828b3eaedd5c988a669c62fcd83e69079d8351d53f2a360569",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002849",
+    "name": "萨克斯",
+    "description": "金色弯管，大喇叭口和黑色吹嘴。",
+    "searchText": "萨克斯。金色弯管，大喇叭口和黑色吹嘴。 Saxophone. Create a saxophone. Include a curved hollow tube, a supported bell, a connected neck and mouthpiece, and attached key mechanisms. Use a gold body with a broad flared bell and black mouthpiece. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002849",
+      "title": "Saxophone",
+      "domain": "musical_instruments",
+      "sha256": "33eec69ca0fe7a3882c2f7e590074f22c0f5130f5119a17c7831deb00e7fee2a",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002851",
+    "name": "三脚架吊锅",
+    "description": "黑铁三脚架用链条吊起圆形带盖锅。",
+    "searchText": "三脚架吊锅。黑铁三脚架用链条吊起圆形带盖锅。 Campfire cooking tripod. Create a campfire cooking tripod. Include three grounded support legs, an upper connection, a suspended cooking fitting, and a coherent hanging chain. Use a black iron tripod holding one round lidded pot above an empty circular ground tray. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002851",
+      "title": "Campfire cooking tripod",
+      "domain": "camping_and_travel",
+      "sha256": "dfb1072e1821f8bea4fc319d2dd10f47c584b91e4e2ac12b8bccfcb70690f511",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002856",
+    "name": "电动滑板车",
+    "description": "深灰色踏板、直立转向杆和车把下方的小灯。",
+    "searchText": "电动滑板车。深灰色踏板、直立转向杆和车把下方的小灯。 Electric scooter. Create an electric scooter. Include a narrow standing deck, a steering column, aligned wheels, and a handlebar grip assembly. Use a charcoal deck, a straight stem, and a small headlamp beneath the handlebars. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002856",
+      "title": "Electric scooter",
+      "domain": "ground_transport",
+      "sha256": "6a479969a44d9e317f849d9daca2f49c782c94d5946058ca15c5cb7b9103242d",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002874",
+    "name": "玩具骑士机器人",
+    "description": "蓝色装甲，银色关节，左手持小圆盾。",
+    "searchText": "玩具骑士机器人。蓝色装甲，银色关节，左手持小圆盾。 Toy-like knight robot character. Create a toy-like knight robot character. Depict a compact humanoid body, a helmet-shaped head, clearly articulated limbs, and simple protective shell plates. Use blue armor panels, silver joints, and a small round shield held in the left hand. Show the full body with readable limbs, balanced proportions, and all equipment visibly attached or held. Use a plain presentation. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002874",
+      "title": "Toy-like knight robot character",
+      "domain": "robots_and_constructs",
+      "sha256": "61ef8207d3a8488da70e33424740c812fd1e30cd9efeda5e96b01afe8fdc8a3a",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002879",
+    "name": "木壳收音机",
+    "description": "棕色木壳，米白织物扬声器网，两个黄铜旋钮。",
+    "searchText": "木壳收音机。棕色木壳，米白织物扬声器网，两个黄铜旋钮。 Tabletop radio. Create a tabletop radio. Include a supported enclosure, a readable speaker grille, attached tuning controls, and a stable lower base. Use a brown wooden case with a cream fabric grille and two round brass knobs. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002879",
+      "title": "Tabletop radio",
+      "domain": "electronics_and_optics",
+      "sha256": "4fe40477c83734ff2bddf5e3e767843f49e4cb23cabf58f8caa1e49d49831198",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002893",
+    "name": "冰淇淋推车",
+    "description": "浅蓝色带轮推车，顶有蓝白条纹遮阳伞。",
+    "searchText": "冰淇淋推车。浅蓝色带轮推车，顶有蓝白条纹遮阳伞。 Ice cream serving cart. Create an ice cream serving cart. Include an insulated wheeled box, top serving lids, a push handle, and a supported shade structure. Use a pale blue body with two round lids and a striped white-and-blue umbrella. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002893",
+      "title": "Ice cream serving cart",
+      "domain": "cuisine_and_markets",
+      "sha256": "4f2f15e23240b51853672035e65479567b9ce9c3704da12fe5196aa5d8494db4",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-002905",
+    "name": "橙色章鱼",
+    "description": "圆形头部，橙色身体，八只末端卷曲的触须和奶油色吸盘。",
+    "searchText": "橙色章鱼。圆形头部，橙色身体，八只末端卷曲的触须和奶油色吸盘。 Octopus companion character. Create an octopus companion character. Depict a rounded mantle, a readable face, eight attached arms, and a coherent supported resting pose. Use orange skin with cream suction cups and short curled arm tips. Show the full body with readable limbs, balanced proportions, and all equipment visibly attached or held. Use a plain presentation. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-002905",
+      "title": "Octopus companion character",
+      "domain": "creatures_and_companions",
+      "sha256": "5ae74843a0ae0f766a0850d7c6bd5f30f8321c7c6ad1c49dd0a10be9b5c5dcc7",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-003133",
+    "name": "银黑电水壶",
+    "description": "银色圆筒形壶身，黑色后把手，扁圆形底座。",
+    "searchText": "银黑电水壶。银色圆筒形壶身，黑色后把手，扁圆形底座。 Electric kettle. Please build an electric kettle. Include a stable vessel body, a connected handle, a fitted lid, a pouring spout, and a supported power base. Use a silver cylindrical body with a black rear handle and a flat round base. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-003133",
+      "title": "Electric kettle",
+      "domain": "household_appliances",
+      "sha256": "f908d40051356a1173e1924527bbb9f8be87e793342d45e11dab49a8aa58b217",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-003443",
+    "name": "橙色布篷渔船",
+    "description": "橙色船壳，开敞小船，四根柱子支起小布篷。",
+    "searchText": "橙色布篷渔船。橙色船壳，开敞小船，四根柱子支起小布篷。 Fishing skiff. Make a fishing skiff. Include a shallow hull, an open interior, cross benches, and a clearly supported propulsion assembly. Use an orange hull with a small fabric canopy held by four posts. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-003443",
+      "title": "Fishing skiff",
+      "domain": "watercraft",
+      "sha256": "0918453aa3dc26de3fffcd7c1939b380796922714e3eb4933e90ae2a1a3ab65f",
+      "omittedNonTrianglePrimitives": 0
+    }
+  },
+  {
+    "id": "ccore-003867",
+    "name": "奶油色掀盖电水壶",
+    "description": "奶油色壶身，顶部壶盖打开，把手下有小红开关。",
+    "searchText": "奶油色掀盖电水壶。奶油色壶身，顶部壶盖打开，把手下有小红开关。 Electric kettle. Please create an electric kettle. Include a stable vessel body, a connected handle, a fitted lid, a pouring spout, and a supported power base. Use a cream body with a hinged top lid shown open and a small red switch at the handle base. Make the main structure read clearly, with plausible supports, attachments, and spacing between moving parts. Use a plain presentation without extra scenery. Keep it static.",
+    "source": {
+      "dataset": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+      "revision": "276821245d5714b95571465569ed5b844ac6adc7",
+      "assetId": "asset-003867",
+      "title": "Electric kettle",
+      "domain": "household_appliances",
+      "sha256": "e9dccc5e434a3ffabc7d64451883367764d3473a299808ca09ae5d63a569242c",
+      "omittedNonTrianglePrimitives": 0
+    }
+  }
+]

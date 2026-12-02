@@ -1,0 +1,3 @@
+Burger · Grab3D · CC0 1.0
+https://grab3d.com/models/food/burger/
+GullSync 烘焙了原始贴图的颜色，并将整颗汉堡适配到角色头部。
