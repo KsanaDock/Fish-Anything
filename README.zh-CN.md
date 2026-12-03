@@ -1,8 +1,8 @@
-# Fish Anything（言出法随）—《渔力全开》开源 Mod
+# Fish Anything（言出法随）—《渔力全开》免费非商用 Mod
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-**Fish Anything** 是一款面向 **《渔力全开》（How to Fish）** 的开源联机 BepInEx Mod。支持在游戏内通过轮盘与自然语言实时生成 **0.05–50 米 3D 道具与巨型钓获、可行走且可枪击破坏的建筑、武器/鱼竿/炸弹换皮、天空飞行巨物**，以及 **Steam 房间联机同步换头与好友共创**，内置完整中英文界面一键切换。
+**Fish Anything** 是一款面向 **《渔力全开》（How to Fish）** 的免费公开源码联机 BepInEx Mod（禁止商用）。支持在游戏内通过轮盘与自然语言实时生成 **0.05–50 米 3D 道具与巨型钓获、可行走且可枪击破坏的建筑、武器/鱼竿/炸弹换皮、天空飞行巨物**，以及 **Steam 房间联机同步换头与好友共创**，内置完整中英文界面一键切换。
 
 ---
 
@@ -57,5 +57,5 @@ python tools/package_heads.py
 
 ## 许可证与素材说明
 
-- 插件、本地工作台与脚本源码采用 **MIT 许可**（见 [LICENSE](LICENSE)）。
+- 插件、本地工作台与脚本源码采用 **[CC BY-NC-SA 4.0（署名－非商业性使用－相同方式共享 4.0 国际许可）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**（见 [LICENSE](LICENSE)）：欢迎免费下载游玩、学习与非商用二改分享，**严禁用于任何商业用途、倒卖或付费整合包**。
 - 内置头套、道具库与 Windows 加载器沿用各自原始许可（CC0 1.0、CC BY 4.0、CC BY-SA 4.0、MIT），详见 `assets/*.SOURCE.md`、`assets/*.CREDIT.txt` 与 `assets/catch-library/SOURCES.md`。

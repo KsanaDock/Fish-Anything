@@ -1,32 +1,31 @@
-MIT License
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
 
 Copyright (c) 2026 Fish Anything Contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This work (the Fish Anything mod source code in `src/`, `local-service/`, and `tools/`,
+and original project documentation) is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+To view a copy of this license and its full legal code, visit:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Summary of Key Terms:
+  - Attribution (BY): You must give appropriate credit, provide a link to the license,
+    and indicate if changes were made.
+  - NonCommercial (NC): You may NOT use this mod, its code, or packaged releases for
+    commercial purposes (including reselling, paid modpacks, or commercial distribution).
+  - ShareAlike (SA): If you remix, transform, or build upon this mod, you must distribute
+    your contributions under the same CC BY-NC-SA 4.0 license.
+  - No Warranty: Provided "as is", without warranty of any kind. This is an unofficial
+    fan-made mod for "How to Fish" and is not affiliated with the game's developers.
 
 ---
 
 Third-Party Assets & Dependencies
 
-- Code in `src/`, `local-service/`, and `tools/` is licensed under the MIT License above.
 - Bundled 3D models in `assets/` and `assets/catch-library/` retain their respective
-  licenses (CC0 1.0, CC BY 4.0, CC BY-SA 4.0, MIT) as documented in each
+  upstream licenses (CC0 1.0, CC BY 4.0, CC BY-SA 4.0, MIT) as documented in each
   `*.SOURCE.md`, `*.CREDIT.txt`, and `assets/catch-library/SOURCES.md`.
 - Windows loader components in `tools/windows/vendor/` retain their upstream BepInEx /
   UnityDoorstop / HarmonyX / MonoMod / Cecil licenses documented in `tools/windows/vendor/`.

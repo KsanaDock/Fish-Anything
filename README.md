@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-**Fish Anything** is an open-source multiplayer BepInEx mod for **How to Fish** (*渔力全开*) that lets you **type anything into existence** right inside the game — with real-time 3D generation, walkable & destructible architecture, reskinned weapons/rods/bombs, giant catches up to 50 meters, flying sky giants, and peer-to-peer custom head sharing.
+**Fish Anything** is a free, source-available multiplayer BepInEx mod for **How to Fish** (*渔力全开*) that lets you **type anything into existence** right inside the game — with real-time 3D generation, walkable & destructible architecture, reskinned weapons/rods/bombs, giant catches up to 50 meters, flying sky giants, and peer-to-peer custom head sharing.
 
 ---
 
@@ -68,5 +68,5 @@ python tools/package_heads.py
 
 ## License & Asset Credits
 
-- Mod source code (`src/`, `local-service/`, `tools/`): **MIT License** (see [LICENSE](LICENSE)).
+- Mod source code (`src/`, `local-service/`, `tools/`): **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)** — free for non-commercial play, modding, and sharing with attribution under the same license; **commercial use and resale are strictly prohibited** (see [LICENSE](LICENSE)).
 - Bundled 3D models & third-party loaders retain their original licenses (CC0 1.0, CC BY 4.0, CC BY-SA 4.0, MIT) — see `assets/*.SOURCE.md`, `assets/*.CREDIT.txt`, and `assets/catch-library/SOURCES.md`.
